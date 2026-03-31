@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: one-m-messages
+    orgId: 1
+    folder: one_m_messages
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 10
+    options:
+      path: /var/lib/grafana/dashboards

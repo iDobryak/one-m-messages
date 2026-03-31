@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package ingest.v1;
+
+message ClientMessage {
+  uint64 seq_no = 1;
+  int32 cur_id = 2;
+  int32 value = 3;
+}
+
+message Ack {
+  uint64 seq_no = 1;
+  string status = 2;
+  string error_code = 3;
+  string server_time = 4;
+}
+
+service IngestService {
+  rpc StreamMessages(stream ClientMessage) returns (stream Ack);
+}

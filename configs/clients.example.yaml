@@ -1,0 +1,11 @@
+clients:
+  - client_name: "cli0000001"
+    token: "replace-me-single-client-token"
+    enabled: true
+  - client_name: "cli0000002"
+    token: "replace-me-second-client-token"
+    enabled: true
+  - client_name: "dynamic"
+    token: "replace-me-bulk-token"
+    enabled: true
+    allow_dynamic_client_name: true
